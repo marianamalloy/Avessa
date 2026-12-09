@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pré-venda — AVESSA</title>
-<meta name="description" content="Reserve sua peça da primeira coleção AVESSA com desconto e acesso antecipado.">
+<title>Pré-venda do lenço para o deck — AVESSA</title>
+<meta name="description" content="Reserve o lenço para o deck da AVESSA com desconto e acesso antecipado.">
 <link rel="icon" type="image/png" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +20,7 @@
       <img class="marca__logo" src="img/logo.png" alt="AVESSA">
     </a>
     <div class="botoes" style="align-items: center; gap: 8px 24px">
-      <span class="kicker" style="letter-spacing: 0.1em">pré-venda · coleção nº 01</span>
+      <span class="kicker" style="letter-spacing: 0.1em">pré-venda · lenço para o deck</span>
       <a href="index.html" class="btn btn--pilula">← voltar ao site</a>
     </div>
   </div>
@@ -28,10 +28,10 @@
 
 <main class="container pv">
   <aside class="pv__lado">
-    <p class="kicker">formulário de interesse</p>
-    <h1>Reserve antes<br>de virar <span class="virado">avesso</span>.</h1>
-    <p>A primeira coleção sai em tiragem pequena. Quem entra na pré-venda escolhe primeiro, paga menos e recebe antes de todo mundo.</p>
-    <img src="img/joias.jpg" alt="Sombra de galho com folhas num muro cinza, cortada por um semicírculo vermelho">
+    <p class="kicker">pré-venda · lenço para o deck</p>
+    <h1>Um lenço para<br>o deck. E para o <span class="virado">resto</span> do dia.</h1>
+    <p>A primeira peça da AVESSA é um lenço com flores vermelhas desfocadas sobre fundo branco e borda vermelha. Abre na hora da tiragem, embrulha as cartas e vai na bolsa — ou no pescoço. Sai em tiragem pequena: quem entra na pré-venda garante o seu, paga menos e recebe antes.</p>
+    <img src="img/lenco.jpg" alt="Lenço AVESSA aberto na parede: duas flores vermelhas desfocadas sobre fundo branco, borda vermelha e o logo AVESSA">
     <ul class="beneficios">
       <li><span>01</span>15% de desconto na pré-venda</li>
       <li><span>02</span>Acesso 48h antes da loja abrir</li>
@@ -79,27 +79,47 @@
 
       <!-- PASSO 2 -->
       <div class="passo" data-passo="2" hidden>
-        <h2>O que te interessa?</h2>
+        <h2>Como o lenço entraria no seu dia?</h2>
         <fieldset class="grupo">
-          <legend>produtos — pode marcar mais de um</legend>
+          <legend>como você usaria — pode marcar mais de um</legend>
           <div class="chips">
-            <label class="opcao"><input type="checkbox" name="produtos" value="Anel de proteção"><span>Anel de proteção</span></label>
-            <label class="opcao"><input type="checkbox" name="produtos" value="Colar / pingente"><span>Colar / pingente</span></label>
-            <label class="opcao"><input type="checkbox" name="produtos" value="Brincos"><span>Brincos</span></label>
-            <label class="opcao"><input type="checkbox" name="produtos" value="Tarot completo"><span>Tarot completo</span></label>
-            <label class="opcao"><input type="checkbox" name="produtos" value="Oráculo de bolso"><span>Oráculo de bolso</span></label>
-            <label class="opcao"><input type="checkbox" name="produtos" value="Incensos e suportes"><span>Incensos e suportes</span></label>
+            <label class="opcao"><input type="checkbox" name="usos" value="Abrir na tiragem"><span>Abrir na tiragem</span></label>
+            <label class="opcao"><input type="checkbox" name="usos" value="Embrulhar o deck"><span>Embrulhar o deck</span></label>
+            <label class="opcao"><input type="checkbox" name="usos" value="No pescoço ou no cabelo"><span>No pescoço ou no cabelo</span></label>
+            <label class="opcao"><input type="checkbox" name="usos" value="Amarrado na bolsa"><span>Amarrado na bolsa</span></label>
+            <label class="opcao"><input type="checkbox" name="usos" value="Para presentear"><span>Para presentear</span></label>
           </div>
         </fieldset>
         <fieldset class="grupo">
-          <legend>quanto pensa em investir na primeira compra</legend>
-          <div class="faixas">
-            <label class="opcao"><input type="radio" name="faixa" value="até R$ 100"><span>até R$ 100</span></label>
-            <label class="opcao"><input type="radio" name="faixa" value="R$ 100–200"><span>R$ 100–200</span></label>
-            <label class="opcao"><input type="radio" name="faixa" value="R$ 200–400"><span>R$ 200–400</span></label>
-            <label class="opcao"><input type="radio" name="faixa" value="acima de R$ 400"><span>acima de R$ 400</span></label>
+          <legend>você já tem um deck?</legend>
+          <div class="linhas">
+            <label class="opcao"><input type="radio" name="deck" value="Sim, de tarot"><span>Sim, de tarot</span></label>
+            <label class="opcao"><input type="radio" name="deck" value="Sim, um oráculo"><span>Sim, um oráculo</span></label>
+            <label class="opcao"><input type="radio" name="deck" value="Ainda não"><span>Ainda não</span></label>
           </div>
         </fieldset>
+        <fieldset class="grupo">
+          <legend>quantos lenços você reservaria</legend>
+          <div class="faixas">
+            <label class="opcao"><input type="radio" name="quantidade" value="1"><span>1</span></label>
+            <label class="opcao"><input type="radio" name="quantidade" value="2"><span>2</span></label>
+            <label class="opcao"><input type="radio" name="quantidade" value="3 ou mais"><span>3 ou mais</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="grupo">
+          <legend>quanto pagaria por um lenço</legend>
+          <div class="faixas">
+            <label class="opcao"><input type="radio" name="faixa" value="até R$ 60"><span>até R$ 60</span></label>
+            <label class="opcao"><input type="radio" name="faixa" value="R$ 60–90"><span>R$ 60–90</span></label>
+            <label class="opcao"><input type="radio" name="faixa" value="R$ 90–120"><span>R$ 90–120</span></label>
+            <label class="opcao"><input type="radio" name="faixa" value="acima de R$ 120"><span>acima de R$ 120</span></label>
+          </div>
+        </fieldset>
+      </div>
+
+      <!-- PASSO 3 -->
+      <div class="passo" data-passo="3" hidden>
+        <h2>Quase lá.</h2>
         <fieldset class="grupo">
           <legend>qual a sua relação com o esotérico</legend>
           <div class="linhas">
@@ -108,11 +128,6 @@
             <label class="opcao"><input type="radio" name="relacao" value="Gosto mais do objeto que do ritual"><span>Gosto mais do objeto que do ritual</span></label>
           </div>
         </fieldset>
-      </div>
-
-      <!-- PASSO 3 -->
-      <div class="passo" data-passo="3" hidden>
-        <h2>Quase lá.</h2>
         <fieldset class="grupo">
           <legend>como conheceu a AVESSA</legend>
           <div class="chips">
@@ -122,8 +137,8 @@
             <label class="opcao"><input type="radio" name="origem" value="Outro"><span>Outro</span></label>
           </div>
         </fieldset>
-        <label class="campo">algum símbolo ou objeto que você gostaria de ver? (opcional)
-          <input type="text" name="desejo" placeholder="Ex.: olho grego, figa, um oráculo de plantas…">
+        <label class="campo">alguma dúvida ou sugestão? (opcional)
+          <input type="text" name="desejo" placeholder="Ex.: qual o tamanho, se dá para lavar…">
         </label>
         <label class="aceite">
           <input type="checkbox" name="aceite" value="true">
@@ -153,9 +168,10 @@
       <img src="img/icon.png" alt="">
       <p class="kicker">reserva nº <span id="ok-reserva">0000</span></p>
       <h2 tabindex="-1" id="ok-titulo">Pronto, <span id="ok-nome"></span>.<br>Seu lugar está guardado.</h2>
-      <p>Vamos mandar para <strong id="ok-email"></strong> o acesso antecipado e o cupom de 15% assim que a pré-venda abrir.</p>
+      <p>Vamos mandar para <strong id="ok-email"></strong> o acesso antecipado e o cupom de 15% assim que a pré-venda do lenço abrir.</p>
       <div class="tabela">
-        <div><span>Interesse</span><span id="ok-produtos"></span></div>
+        <div><span>Como vai usar</span><span id="ok-lenco"></span></div>
+        <div><span>Quantidade</span><span id="ok-qtd"></span></div>
         <div><span>Faixa</span><span id="ok-faixa"></span></div>
       </div>
       <div class="botoes">

@@ -36,7 +36,10 @@
       email: valor('email'),
       zap: valor('zap'),
       cidade: valor('cidade'),
-      produtos: marcados('produtos'),
+      produto: 'Lenço para o deck',
+      usos: marcados('usos'),
+      deck: valor('deck'),
+      quantidade: valor('quantidade'),
       faixa: valor('faixa'),
       relacao: valor('relacao'),
       origem: valor('origem'),
@@ -59,8 +62,9 @@
       if (!/^\S+@\S+\.\S+$/.test(d.email)) return ['Confira o e-mail — parece incompleto.', 'email'];
     }
     if (n === 2) {
-      if (!d.produtos.length) return ['Escolha pelo menos um produto.', 'produtos'];
-      if (!d.faixa) return ['Escolha uma faixa de investimento.', 'faixa'];
+      if (!d.usos.length) return ['Conte pelo menos um jeito que você usaria o lenço.', 'usos'];
+      if (!d.quantidade) return ['Diga quantos lenços você reservaria.', 'quantidade'];
+      if (!d.faixa) return ['Escolha quanto pagaria por um lenço.', 'faixa'];
     }
     if (n === 3 && !d.aceite) return ['Marque o aceite para receber o aviso da pré-venda.', 'aceite'];
     return null;
@@ -87,7 +91,8 @@
     document.getElementById('resumo-1').textContent =
       (d.nome || '—') + (pr ? ' (' + pr + ')' : '') + ' · ' + (d.email || '—');
     document.getElementById('resumo-2').textContent =
-      (d.produtos.join(', ') || 'nenhum produto') + ' · ' + (d.faixa || 'sem faixa');
+      'Lenço AVESSA × ' + (d.quantidade || '—') + ' · ' + (d.faixa || 'sem faixa') +
+      (d.usos.length ? ' · ' + d.usos.join(', ').toLowerCase() : '');
   }
 
   btnVoltar.addEventListener('click', function () { mostrar(passo - 1); });
@@ -156,7 +161,8 @@
     document.getElementById('ok-reserva').textContent = resposta.reserva;
     document.getElementById('ok-nome').textContent = d.nome.split(' ')[0];
     document.getElementById('ok-email').textContent = d.email;
-    document.getElementById('ok-produtos').textContent = d.produtos.join(', ');
+    document.getElementById('ok-lenco').textContent = d.usos.join(', ').toLowerCase();
+    document.getElementById('ok-qtd').textContent = d.quantidade;
     document.getElementById('ok-faixa').textContent = d.faixa;
     form.hidden = true;
     sucesso.hidden = false;
