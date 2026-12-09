@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pré-venda — AVESSA</title>
+<meta name="description" content="Reserve sua peça da primeira coleção AVESSA com desconto e acesso antecipado.">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="container topo__in">
+    <a href="index.html" class="marca" aria-label="AVESSA, voltar ao site">
+      <img class="marca__icone" src="img/icon.png" alt="">
+      <img class="marca__logo" src="img/logo.png" alt="AVESSA">
+    </a>
+    <div class="botoes" style="align-items: center; gap: 8px 24px">
+      <span class="kicker" style="letter-spacing: 0.1em">pré-venda · coleção nº 01</span>
+      <a href="index.html" class="btn btn--pilula">← voltar ao site</a>
+    </div>
+  </div>
+</header>
+
+<main class="container pv">
+  <aside class="pv__lado">
+    <p class="kicker">formulário de interesse</p>
+    <h1>Reserve antes<br>de virar <span class="virado">avesso</span>.</h1>
+    <p>A primeira coleção sai em tiragem pequena. Quem entra na pré-venda escolhe primeiro, paga menos e recebe antes de todo mundo.</p>
+    <img src="img/joias.jpg" alt="Sombra de galho com folhas num muro cinza, cortada por um semicírculo vermelho">
+    <ul class="beneficios">
+      <li><span>01</span>15% de desconto na pré-venda</li>
+      <li><span>02</span>Acesso 48h antes da loja abrir</li>
+      <li><span>03</span>Sem cobrança agora — só interesse</li>
+    </ul>
+  </aside>
+
+  <section class="form-caixa" aria-labelledby="form-titulo">
+    <form id="form-prevenda" class="form" novalidate>
+      <ol class="progresso" aria-label="Progresso">
+        <li class="feito">1 · dados</li>
+        <li>2 · interesse</li>
+        <li>3 · confirmação</li>
+      </ol>
+
+      <!-- PASSO 1 -->
+      <div class="passo" data-passo="1">
+        <h2 id="form-titulo">Quem é você?</h2>
+        <label class="campo">nome
+          <input type="text" name="nome" autocomplete="name" placeholder="Como podemos te chamar" required>
+        </label>
+        <fieldset class="grupo">
+          <legend>pronomes (opcional)</legend>
+          <div class="chips">
+            <label class="opcao"><input type="radio" name="pronome" value="ela/dela"><span>ela/dela</span></label>
+            <label class="opcao"><input type="radio" name="pronome" value="ele/dele"><span>ele/dele</span></label>
+            <label class="opcao"><input type="radio" name="pronome" value="elu/delu"><span>elu/delu</span></label>
+            <label class="opcao"><input type="radio" name="pronome" value="outros"><span>outros</span></label>
+            <label class="opcao"><input type="radio" name="pronome" value="prefiro não dizer"><span>prefiro não dizer</span></label>
+          </div>
+          <label class="campo" id="pronome-outro" style="margin-top: 16px" hidden>quais?
+            <input type="text" name="pronomeTexto" placeholder="Escreva como prefere ser tratade">
+          </label>
+        </fieldset>
+        <label class="campo">e-mail
+          <input type="email" name="email" autocomplete="email" placeholder="voce@email.com" required>
+        </label>
+        <label class="campo">whatsapp (opcional)
+          <input type="tel" name="zap" autocomplete="tel" placeholder="(31) 9 0000-0000">
+        </label>
+        <label class="campo">cidade
+          <input type="text" name="cidade" autocomplete="address-level2" placeholder="Belo Horizonte, MG">
+        </label>
+      </div>
+
+      <!-- PASSO 2 -->
+      <div class="passo" data-passo="2" hidden>
+        <h2>O que te interessa?</h2>
+        <fieldset class="grupo">
+          <legend>produtos — pode marcar mais de um</legend>
+          <div class="chips">
+            <label class="opcao"><input type="checkbox" name="produtos" value="Anel de proteção"><span>Anel de proteção</span></label>
+            <label class="opcao"><input type="checkbox" name="produtos" value="Colar / pingente"><span>Colar / pingente</span></label>
+            <label class="opcao"><input type="checkbox" name="produtos" value="Brincos"><span>Brincos</span></label>
+            <label class="opcao"><input type="checkbox" name="produtos" value="Tarot completo"><span>Tarot completo</span></label>
+            <label class="opcao"><input type="checkbox" name="produtos" value="Oráculo de bolso"><span>Oráculo de bolso</span></label>
+            <label class="opcao"><input type="checkbox" name="produtos" value="Incensos e suportes"><span>Incensos e suportes</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="grupo">
+          <legend>quanto pensa em investir na primeira compra</legend>
+          <div class="faixas">
+            <label class="opcao"><input type="radio" name="faixa" value="até R$ 100"><span>até R$ 100</span></label>
+            <label class="opcao"><input type="radio" name="faixa" value="R$ 100–200"><span>R$ 100–200</span></label>
+            <label class="opcao"><input type="radio" name="faixa" value="R$ 200–400"><span>R$ 200–400</span></label>
+            <label class="opcao"><input type="radio" name="faixa" value="acima de R$ 400"><span>acima de R$ 400</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="grupo">
+          <legend>qual a sua relação com o esotérico</legend>
+          <div class="linhas">
+            <label class="opcao"><input type="radio" name="relacao" value="Pratico com frequência"><span>Pratico com frequência</span></label>
+            <label class="opcao"><input type="radio" name="relacao" value="Tenho curiosidade"><span>Tenho curiosidade</span></label>
+            <label class="opcao"><input type="radio" name="relacao" value="Gosto mais do objeto que do ritual"><span>Gosto mais do objeto que do ritual</span></label>
+          </div>
+        </fieldset>
+      </div>
+
+      <!-- PASSO 3 -->
+      <div class="passo" data-passo="3" hidden>
+        <h2>Quase lá.</h2>
+        <fieldset class="grupo">
+          <legend>como conheceu a AVESSA</legend>
+          <div class="chips">
+            <label class="opcao"><input type="radio" name="origem" value="Instagram"><span>Instagram</span></label>
+            <label class="opcao"><input type="radio" name="origem" value="Indicação"><span>Indicação</span></label>
+            <label class="opcao"><input type="radio" name="origem" value="Feira / evento"><span>Feira / evento</span></label>
+            <label class="opcao"><input type="radio" name="origem" value="Outro"><span>Outro</span></label>
+          </div>
+        </fieldset>
+        <label class="campo">algum símbolo ou objeto que você gostaria de ver? (opcional)
+          <input type="text" name="desejo" placeholder="Ex.: olho grego, figa, um oráculo de plantas…">
+        </label>
+        <label class="aceite">
+          <input type="checkbox" name="aceite" value="true">
+          <span>Aceito receber e-mails da AVESSA sobre a pré-venda e o lançamento. Dá para sair a qualquer momento.</span>
+        </label>
+        <div class="resumo">
+          <span class="resumo__label">resumo</span>
+          <span id="resumo-1">—</span>
+          <span id="resumo-2" class="resumo__sub">—</span>
+        </div>
+      </div>
+
+      <!-- campo invisível contra robôs -->
+      <label class="honeypot" aria-hidden="true">Não preencha<input type="text" name="site" tabindex="-1" autocomplete="off"></label>
+
+      <p class="erro" role="alert" id="erro"></p>
+
+      <div class="acoes">
+        <button type="button" class="btn" id="voltar" hidden>← Voltar</button>
+        <span class="vazio"></span>
+        <button type="submit" class="btn btn--escuro" id="avancar">Continuar →</button>
+      </div>
+    </form>
+
+    <!-- SUCESSO -->
+    <div class="sucesso" id="sucesso" role="status" hidden>
+      <img src="img/icon.png" alt="">
+      <p class="kicker">reserva nº <span id="ok-reserva">0000</span></p>
+      <h2 tabindex="-1" id="ok-titulo">Pronto, <span id="ok-nome"></span>.<br>Seu lugar está guardado.</h2>
+      <p>Vamos mandar para <strong id="ok-email"></strong> o acesso antecipado e o cupom de 15% assim que a pré-venda abrir.</p>
+      <div class="tabela">
+        <div><span>Interesse</span><span id="ok-produtos"></span></div>
+        <div><span>Faixa</span><span id="ok-faixa"></span></div>
+      </div>
+      <div class="botoes">
+        <a href="index.html" class="btn btn--escuro">Voltar ao site</a>
+        <button type="button" class="btn" id="nova">Fazer outra reserva</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape rodape--fino">
+  <div class="container rodape__in">
+    <div class="rodape__base">
+      <span>outros ângulos</span>
+      <span id="modo-aviso"></span>
+      <span>© <span id="ano">2026</span> AVESSA</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/pre-venda.js"></script>
+</body>
+</html>
